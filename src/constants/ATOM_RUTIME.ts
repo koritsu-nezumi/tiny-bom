@@ -10,6 +10,6 @@ export const ATOM_RUNTIME = Atom.runtime(
         "00001_INITIAL_SETUP": M00001_INITIAL_SETUP,
       }),
     }),
-    PgliteClient.layer({ dataDir: "memory://" }),
+    PgliteClient.layer({ dataDir: "idb://tiny-bom" }),
   ),
 );
