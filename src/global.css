@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes:
+    cmyk --default,
+    night --prefersdark;
+}
+
+@theme {
+  --font-sans: "Google Sans Flex", sans-serif;
+}
